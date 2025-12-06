@@ -1,0 +1,30 @@
+# Binarios
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+api
+
+# Archivos de prueba
+*_test.go
+*.test
+
+# Archivos de desarrollo
+.git
+.gitignore
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Documentación
+README.md
+*.md
+
+# Archivos temporales
+*.log
+tmp/
+temp/
+
